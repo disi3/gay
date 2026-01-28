@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Vietnam</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #ce1126 0%, #ffd500 50%, #ce1126 100%);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.1rem;
+            font-style: italic;
+        }
+        
+        nav {
+            background-color: #333;
+            padding: 1rem;
+            text-align: center;
+        }
+        
+        nav a {
+            color: white;
+            margin: 0 1.5rem;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #ffd500;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        section {
+            margin: 2rem 0;
+            padding: 1.5rem;
+            border-left: 4px solid #ce1126;
+            background-color: #f9f9f9;
+        }
+        
+        section h2 {
+            color: #ce1126;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+        
+        section p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .info-card {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .info-card h3 {
+            color: #ffd500;
+            margin-bottom: 0.5rem;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+        
+        ul {
+            margin-left: 2rem;
+            margin-top: 1rem;
+        }
+        
+        ul li {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🇻🇳 Welcome to Vietnam</h1>
+        <p>Discover the beauty of Southeast Asia</p>
+    </header>
+    
+    <nav>
+        <a href="#about">About</a>
+        <a href="#culture">Culture</a>
+        <a href="#attractions">Attractions</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    
+    <div class="container">
+        <section id="about">
+            <h2>About Vietnam</h2>
+            <p>Vietnam, officially known as the Socialist Republic of Vietnam, is located in Southeast Asia. With a population of over 97 million people, it is the world's 15th most populous country. The capital and largest city is Hanoi, while Ho Chi Minh City (formerly Saigon) is the economic hub.</p>
+            <p>Vietnam has a rich history spanning thousands of years, with unique culture, traditions, and architecture influenced by Chinese, French, and American periods. Today, Vietnam is a vibrant, rapidly developing nation known for its hospitality, delicious cuisine, and stunning natural landscapes.</p>
+        </section>
+        
+        <section id="culture">
+            <h2>Culture & Traditions</h2>
+            <p>Vietnamese culture is deeply rooted in family values and respect for elders. The country celebrates several important holidays and festivals throughout the year.</p>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Tet Festival</h3>
+                    <p>The Lunar New Year celebration is the most important festival, marking the beginning of spring with family gatherings, traditional foods, and vibrant celebrations throughout the country.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Traditional Cuisine</h3>
+                    <p>Vietnamese food is famous worldwide for its fresh ingredients, aromatic herbs, and balanced flavors. Dishes like Pho, Banh Mi, and Spring Rolls are beloved by food lovers globally.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Traditional Arts</h3>
+                    <p>Vietnam has a rich tradition of water puppetry, silk painting, and lacquer ware. These arts reflect the soul and history of the Vietnamese people.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Martial Arts</h3>
+                    <p>Vietnamese martial arts, including Vovinam and traditional kung fu, have been practiced for centuries and remain popular today.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="attractions">
+            <h2>Must-Visit Attractions</h2>
+            <ul>
+                <li><strong>Halong Bay:</strong> A UNESCO World Heritage Site featuring thousands of limestone islands and emerald waters - one of the world's most beautiful natural wonders.</li>
+                <li><strong>Hoi An Ancient Town:</strong> A charming riverside town with well-preserved architecture dating back to the 15th century.</li>
+                <li><strong>Mekong Delta:</strong> A vast network of rivers and canals in southern Vietnam, famous for its floating markets and lush landscapes.</li>
+                <li><strong>Hanoi:</strong> The capital city with French colonial architecture, vibrant street culture, and the iconic Hoan Kiem Lake.</li>
+                <li><strong>Ho Chi Minh City:</strong> A bustling metropolis with modern skyscrapers, war museums, and energetic street life.</li>
+                <li><strong>Sapa:</strong> A mountain town known for terraced rice fields, cool climate, and hill tribe communities.</li>
+                <li><strong>Da Nang:</strong> A coastal city with beautiful beaches, the stunning Marble Mountains, and the Golden Bridge.</li>
+            </ul>
+        </section>
+        
+        <section id="contact">
+            <h2>Quick Facts</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Official Language</h3>
+                    <p>Vietnamese</p>
+                </div>
+                <div class="info-card">
+                    <h3>Currency</h3>
+                    <p>Vietnamese Dong (VND)</p>
+                </div>
+                <div class="info-card">
+                    <h3>Population</h3>
+                    <p>Over 97 million</p>
+                </div>
+                <div class="info-card">
+                    <h3>Best Time to Visit</h3>
+                    <p>October to April</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 Welcome to Vietnam. All rights reserved.</p>
+        <p>Discover the magic of Southeast Asia | Vietnam</p>
+    </footer>
+</body>
+</html>
